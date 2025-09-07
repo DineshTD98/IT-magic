@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0">
+        <title>html</title>
+        <meta name="author" content="dinesh thangavel">
+        <link rel="stylesheet" href="htmlpage.css">
+        <link rel="icon" href="htmlimages/favicon-16x16.png">
+    </head>
+    <body>
+            <div class="navbar2">
+                <div class="navbar2logo">
+                     <img src="indexpage-images/navbarlogo.webp" alt="logo" width="150px" height="70px">
+                     <h4>Learn the magic of<br> computer</h4>
+                </div>
+                <div class="navbar2list">
+                     <a href="index.html">HOMEPAGE</a>   
+                     <a href="" target="_blank">HTML</a>
+                     <a href="" target="_blank">CSS</a>
+                     <a href="" target="_blank">BOOTSTRAP</a>
+                     <a href="" target="_blank">JAVASCRIPT</a>
+                </div>
+                <div class="login">
+                     <a href="" target="_blank"><img src="indexpage-images/sign-in-image.jpg" alt="" width="50px"></a>
+                     <a href="" target="_blank"><img src="indexpage-images/menu.png" alt="" width="50px"></a>
+                </div>
+            </div>
+        <section>
+            <div class="gridhtml">
+                <div class="leftgrid">
+                    <h1 style="margin-top: 30px ; background-color: cadetblue; color:rgb(14, 13, 13);">HTML tutorial</h1>
+                    <ol>
+                        <a href="#intro"><li>HTML Intro</li></a>
+                        <a href="#basicstructure" target="_blank"><li>HTML Basic structure</li></a> 
+                        <a href="#tags" ><li>HTML Tags</li></a>
+                        <a href="#elements" ><li>HTML Elements</li></a>
+                        <a href="#semantic" ><li>HTML sementic & non-sementic tags</li></a> 
+                        <a href="#link" ><li>HTML Links</li></a>
+                       <a href="" ><li>HTML Attributes</li></a>
+                       <a href="" ><li>HTML Images</li></a>
+                       <a href="" ><li>HTML Table</li></a>
+                      <a href="" ><li>HTML Form</li></a> 
+                      <a href="" ><li>HTML Media</li></a>
+                      <a href="" ><li>HTML Meta tags</li></a>
+                    </ol>
+                </div>
+                <div class="rightgrid">
+                    <div>
+                    <h1 class="h1text" id="intro"> HTML Intro:</h1>
+                    <h2 class="h2class">what is html?</h2>
+                    <p class="para">HTML stands for HyperText Markup Language. It is a standard markup language for 
+                        web page creation. It allows the creation and structure of sections, paragraphs, 
+                        and links using HTML elements (the building blocks of a web page) such as tags and
+                         attributes.It is used to align the content in sementic way by wrapping, which is 
+                         useful in css to add styles and designs. It is static web page.</p>
+                         <p class="para">With HTML you can create your own Website.</p>
+                         <p class="para">HTML is easy to learn - You will enjoy it!</p>
+                    <h2 class="h2class">why is html?</h2>
+                    <p class="para">
+                        HTML is the only markup language available to structure a webpage , so thats why we are using
+                        html, without creating this we can't make a web page.
+                    </p>
+                    <p class="para">
+                          Right now we are using html 5.
+                    </p>
+                    <p class="para">
+                        we are going to see the difference between html and html 5 in this page.
+                         first we used html to make webpages, after that we got a browser and advanced
+                          technologies so we have to update the html aswell for the usage. so we built 
+                          new things to use in html 5. we are going to see the difference between them in 
+                          a table here and also we are going to see about meta characters in head and 
+                          their uses and interview questions.
+                        
+                    </p>
+                    </div>
+                    <div class="html5table">
+                        <table border="1" style="border-collapse: collapse;">
+                           <tr><th>HTML </th>
+                            <th>HTML 5</th>
+                            </tr> 
+                            <tr>
+                                <td>we use docutype to tell the browser what type of document we are using, and browser use doctype to render the html.
+it is very long here. we have to enter like this,
+!doctype HTML PUBLIC "-//W3C//DTD HTML 4.01//EN""http://www.w3.org/TR/html4/strict.dtd"</td>
+                                <td>In html 5 we simplify the doctype, so its easy to remember and it no longer references a dtd.
+it changed to this method
+!doctype html</td>
+                            </tr>
+                            <tr>
+                                <td>it has very less input types to use in a form, so its hard for the user.</td>
+                                <td>In html 5 we add lot of new input types for the user experience. for ex:
+email, range, tel, url, number,date , datetime, datetime-local, colour, search</td>
+                            </tr>
+                            <tr>
+                                <td>it don't have a video and audio inputs</td>
+                                <td>it has a audio and video controls</td>
+                            </tr>
+                            <tr>
+                                <td>no sementic elements used, only have div</td>
+                                <td>Includes sementic elements for a better structure and understanding for the browser</td>
+                            </tr>
+                            <tr>
+                                <td>No specific support for mobiles	mobile friendly to use , we can use 
+                                    in any device.</td>
+                                <td>mobile friendly to use , we can use in any device
+</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="basicstructure" id="basicstructure">
+                        <h1>HTML Basic structure</h1>
+                        <ol>
+                            <li>Root element</li>
+                            <li>Container element</li>
+                            <li>child element</li>
+                        </ol>
+                    </div>
+                    <div class="basicstructurebox">
+                        <div class="rootelement">
+                            <h2>Root element</h2>
+                            <p>HTML</p>
+                        </div>
+                        <div class="rootelement">
+                              <h2>Container element</h2>
+                              <p>Head & Body</p>
+                        </div>
+                        <div class="rootelement">
+                            <h2>Child element</h2>
+                            <p>Inside the body and inside the block level element</p>
+                        </div>
+                          
+                    </div>
+                    <div class="htmltags" id="tags">
+                        <div class="structuretag">
+                        <h1>1.Structure Tags</h1>
+                        <table>
+                            <th>Tag</th>
+                            <th>Function</th>
+                            <tr style="background-color: skyblue;">
+                                <td>  &lt;!docutype html &gt; </td>
+                                <td> Declares the document type as html 5</td>
+                            </tr>
+                            <tr style="background-color: rgb(72, 111, 124); color: aliceblue;">
+                                <td>&lt;html&gt;</td>
+                                <td>Root element containing all HTML content.</td>
+                            </tr>
+                            <tr style="background-color: rgb(3, 55, 77);color: aliceblue;">
+                                <td>&lt;head&gt;</td>
+                                <td>Contains metadata (title, CSS links, scripts).</td>
+                            </tr>
+                            <tr style="background-color: rgb(199, 193, 16); color: aliceblue;">
+                                <td>&lt;title&gt;</td>
+                                <td>Sets the page title in the browser tab.</td>
+                            </tr>
+                            <tr style="background-color: skyblue;color: aliceblue;">
+                                <td>&lt;body&gt;</td>
+                                <td>Contains all visible webpage content.</td>
+                            </tr>
+                        </table>
+                        </div>
+                        <div class="headingtext">
+                            <h1>2.Headings and text Tags</h1>
+                            <table>
+                                <th>Tag</th>
+                                <th>Function</th>
+                            <tr style="background-color: skyblue;">
+                                <td>  &lt;h1 to h6 &gt; </td>
+                                <td>Headings (h1 largest, h6 smallest).</td>
+                            </tr>
+                            <tr style="background-color: rgb(72, 111, 124); color: aliceblue;">
+                                <td>&lt;p&gt;</td>
+                                <td>Paragraph of text.</td>
+                            </tr>
+                            <tr style="background-color: rgb(3, 55, 77);color: aliceblue;">
+                                <td>&lt;br&gt;</td>
+                                <td>line break</td>
+                            </tr>
+                            <tr style="background-color: rgb(199, 193, 16); color: aliceblue;">
+                                <td>&lt;hr&gt;</td>
+                                <td>Horizontal line divider</td>
+                            </tr>
+                            <tr style="background-color: skyblue;color: aliceblue;">
+                                <td>&lt;strong&gt;</td>
+                                <td>Bold, for importance</td>
+                            </tr>
+                            <tr style="background-color: rgb(2, 15, 20);color: aliceblue;">
+                                <td>&lt;em&gt;</td>
+                                <td>italic, for emphasis</td>
+                            </tr><tr style="background-color: rgb(6, 170, 235);color: aliceblue;">
+                                <td>&lt;b&gt;</td>
+                                <td>Bold text</td>
+                            </tr><tr style="background-color: rgb(70, 191, 14);color: aliceblue;">
+                                <td>&lt;i&gt;</td>
+                                <td>italic text</td>
+                            </tr><tr style="background-color: rgb(87, 143, 228);color: aliceblue;">
+                                <td>&lt;mark&gt;</td>
+                                <td>Highlights text</td>
+                            </tr><tr style="background-color: rgb(4, 53, 72);color: aliceblue;">
+                                <td>&lt;small&gt;</td>
+                                <td>smaller text</td>
+                            </tr><tr style="background-color: rgb(232, 187, 9);color: aliceblue;">
+                                <td>&lt;sup&gt;</td>
+                                <td>superscript text</td>
+                            </tr>
+                            <tr style="background-color: rgb(71, 183, 227);color: aliceblue;">
+                                <td>&lt;sub&gt;</td>
+                                <td>subscript text</td>
+                            </tr>
+                            </table>
+                        </div>
+                        <div class="link">
+                             <h1>3.link and navigation Tags</h1>
+                            <table>
+                                <th>Tag</th>
+                                <th>Function</th>
+                            <tr style="background-color: skyblue;">
+                                <td>  &lt;a&gt; </td>
+                                <td>creates a hyperlink.</td>
+                            </tr>
+                            <tr style="background-color: rgb(72, 111, 124); color: aliceblue;">
+                                <td>&lt;nav&gt;</td>
+                                <td>section for navigation links.</td>
+                            </tr>
+                            </table>
+                         </div>
+                         <div class="images-media">
+                            <h1>4.images and media Tags</h1>
+                            <table>
+                                <th>Tag</th>
+                                <th>Function</th>
+                            <tr style="background-color: skyblue;">
+                                <td>  &lt;img&gt; </td>
+                                <td>Displays an image</td>
+                            </tr>
+                            <tr style="background-color: rgb(72, 111, 124); color: aliceblue;">
+                                <td>&lt;figure&gt;</td>
+                                <td>Groups of images with caption.</td>
+                            </tr>
+                            <tr style="background-color: rgb(3, 55, 77);color: aliceblue;">
+                                <td>&lt;figcaption&gt;</td>
+                                <td>Caption for a image.</td>
+                            </tr>
+                            <tr style="background-color: rgb(199, 193, 16); color: aliceblue;">
+                                <td>&lt;audio&gt;</td>
+                                <td>Embeds audio.</td>
+                            </tr>
+                            <tr style="background-color: skyblue;color: aliceblue;">
+                                <td>&lt;video&gt;</td>
+                                <td>Embeds video.</td>
+                            </tr>
+                            <tr style="background-color: rgb(2, 15, 20);color: aliceblue;">
+                                <td>&lt;source&gt;</td>
+                                <td>specifies multible media sources.</td>
+                            </tr><tr style="background-color: rgb(6, 170, 235);color: aliceblue;">
+                                <td>&lt;iframe&gt;</td>
+                                <td>Embeds another webpage or video.</td>
+                            </tr>
+                        </table>
+                         </div>
+                          <div class="lists">
+                            <h1>5.list Tags</h1>
+                            <table>
+                                <th>Tag</th>
+                                <th>Function</th>
+                            <tr style="background-color: skyblue;">
+                                <td>  &lt;ul&gt; </td>
+                                <td>unordered list (bullet list)</td>
+                            </tr>
+                            <tr style="background-color: rgb(72, 111, 124); color: aliceblue;">
+                                <td>&lt;ol&gt;</td>
+                                <td>ordered list (numbered)</td>
+                            </tr>
+                            <tr style="background-color: rgb(3, 55, 77);color: aliceblue;">
+                                <td>&lt;dl&gt;</td>
+                                <td>definition list</td>
+                            </tr>
+                            <tr style="background-color: rgb(16, 138, 186);color: aliceblue;">
+                                <td>&lt;list&gt;</td>
+                                <td>list item</td>
+                            </tr>
+                            <tr style="background-color: rgb(199, 193, 16); color: aliceblue;">
+                                <td>&lt;dt&gt;</td>
+                                <td>term in a definition list.</td>
+                            </tr>
+                            <tr style="background-color: skyblue;color: aliceblue;">
+                                <td>&lt;dd&gt;</td>
+                                <td>Description of a term.</td>
+                            </tr>
+                            
+                        </table>
+                        </div>
+                        <div class="tables">
+                            <h1>6.Table Tags</h1>
+                            <table>
+                                <th>Tag</th>
+                                <th>Function</th>
+                            <tr style="background-color: skyblue;">
+                                <td>  &lt;table&gt; </td>
+                                <td>creates a table</td>
+                            </tr>
+                            <tr style="background-color: rgb(72, 111, 124); color: aliceblue;">
+                                <td>&lt;tr&gt;</td>
+                                <td>Table row</td>
+                            </tr>
+                            <tr style="background-color: rgb(3, 55, 77);color: aliceblue;">
+                                <td>&lt;th&gt;</td>
+                                <td>Table header cell</td>
+                            </tr>
+                            <tr style="background-color: rgb(16, 138, 186);color: aliceblue;">
+                                <td>&lt;td&gt;</td>
+                                <td>Table data cell</td>
+                            </tr>
+                            <tr style="background-color: rgb(199, 193, 16); color: aliceblue;">
+                                <td>&lt;caption&gt;</td>
+                                <td>Table title/caption</td>
+                            </tr>
+                            <tr style="background-color: skyblue;color: aliceblue;">
+                                <td>&lt;thead&gt;</td>
+                                <td>Group of header rows</td>
+                            </tr>
+                             <tr style="background-color: rgb(4, 39, 46);color: aliceblue;">
+                                <td>&lt;tbody&gt;</td>
+                                <td>Group of body rows</td>
+                            </tr> <tr style="background-color: rgb(121, 118, 105);color: aliceblue;">
+                                <td>&lt;tfoot&gt;</td>
+                                <td>Group of footer rows</td>
+                            </tr>
+                            
+                        </table>
+                        </div>
+                        <div class="formtag">
+                            <h1>7.form Tags</h1>
+                            <table>
+                                <th>Tag</th>
+                                <th>Function</th>
+                            <tr style="background-color: skyblue;">
+                                <td>  &lt;form&gt; </td>
+                                <td>creates a form</td>
+                            </tr>
+                            <tr style="background-color: rgb(72, 111, 124); color: aliceblue;">
+                                <td>&lt;input&gt;</td>
+                                <td>user input</td>
+                            </tr>
+                            <tr style="background-color: rgb(3, 55, 77);color: aliceblue;">
+                                <td>&lt;textarea&gt;</td>
+                                <td>Multi line text input.</td>
+                            </tr>
+                            <tr style="background-color: rgb(16, 138, 186);color: aliceblue;">
+                                <td>&lt;label&gt;</td>
+                                <td>Labels for form controls.</td>
+                            </tr>
+                            <tr style="background-color: rgb(199, 193, 16); color: aliceblue;">
+                                <td>&lt;button&gt;</td>
+                                <td>Clickable button.</td>
+                            </tr>
+                            <tr style="background-color: skyblue;color: aliceblue;">
+                                <td>&lt;select&gt;</td>
+                                <td>Dropdown menu</td>
+                            </tr>
+                             <tr style="background-color: rgb(4, 39, 46);color: aliceblue;">
+                                <td>&lt;option&gt;</td>
+                                <td>option in dropdown.</td>
+                            </tr> <tr style="background-color: rgb(121, 118, 105);color: aliceblue;">
+                                <td>&lt;fieldset&gt;</td>
+                                <td>Groups related form elements</td>
+                            </tr>
+                            </tr> 
+                            <tr style="background-color: rgb(25, 53, 70);color: aliceblue;">
+                                <td>&lt;legend&gt;</td>
+                                <td>Title for a fieldset.</td>
+                            </tr>
+                            
+                        </table>
+                        </div>
+                        <div class="semantictags">
+                            <h1>8.semantic Tags</h1>
+                            <table>
+                                <th>Tag</th>
+                                <th>Function</th>
+                            <tr style="background-color: skyblue;">
+                                <td>  &lt;header&gt; </td>
+                                <td>Header section of page or article.</td>
+                            </tr>
+                            <tr style="background-color: rgb(72, 111, 124); color: aliceblue;">
+                                <td>&lt;footer&gt;</td>
+                                <td>Footer section.</td>
+                            </tr>
+                            <tr style="background-color: rgb(3, 55, 77);color: aliceblue;">
+                                <td>&lt;Main&gt;</td>
+                                <td>Main content area.</td>
+                            </tr>
+                            <tr style="background-color: rgb(16, 138, 186);color: aliceblue;">
+                                <td>&lt;section&gt;</td>
+                                <td>Defines a section of content.</td>
+                            </tr>
+                            <tr style="background-color: rgb(199, 193, 16); color: aliceblue;">
+                                <td>&lt;article&gt;</td>
+                                <td>Independent content</td>
+                            </tr>
+                            <tr style="background-color: skyblue;color: aliceblue;">
+                                <td>&lt;aside&gt;</td>
+                                <td>side content (sidebar)</td>
+                            </tr>
+                             <tr style="background-color: rgb(4, 39, 46);color: aliceblue;">
+                                <td>&lt;div&gt;</td>
+                                <td>Generic container for grouping elements.</td>
+                            </tr> <tr style="background-color: rgb(121, 118, 105);color: aliceblue;">
+                                <td>&lt;span&gt;</td>
+                                <td>Inline container for styling.</td>
+                            </tr>
+                        </table>
+                        </div>
+                        <div class="style">
+                            <h1>9.scripts and style Tags</h1>
+                            <table>
+                                <th>Tag</th>
+                                <th>Function</th>
+                            <tr style="background-color: skyblue;">
+                                <td>  &lt;style&gt; </td>
+                                <td>Internal css</td>
+                            </tr>
+                            <tr style="background-color: rgb(72, 111, 124); color: aliceblue;">
+                                <td>&lt;link&gt;</td>
+                                <td>Links external css file.<br>
+                                Links icon to the webpage.</td>
+                            </tr>
+                            <tr style="background-color: rgb(3, 55, 77);color: aliceblue;">
+                                <td>&lt;script&gt;</td>
+                                <td>Embeds javascript.</td>
+                            </tr>
+                            <tr style="background-color: rgb(16, 138, 186);color: aliceblue;">
+                                <td>&lt;noscript&gt;</td>
+                                <td>Content shown if javascript disabled.</td>
+                            </tr>
+                            </table>
+                        </div>
+                        <div class="specialcharacters-meta">
+                            <h1>10.Special characters and meta Tags</h1>
+                            <table>
+                                <th>Tag</th>
+                                <th>Function</th>
+                            <tr style="background-color: skyblue;">
+                                <td>(&nbsp) </td>
+                                <td>Non breaking space.</td>
+                            </tr>
+                            <tr style="background-color: rgb(72, 111, 124); color: aliceblue;">
+                                <td>&copy</td>
+                                <td>Copyright symbol.</td>
+                            </tr>
+                            <tr style="background-color: rgb(3, 55, 77);color: aliceblue;">
+                                <td>&lt;meta&gt;</td>
+                                <td>Meta data (charset, description, viewport)</td>
+                            </tr>
+                            </table>
+                        </div>
+                </div><hr style="margin-top: 30px; height: 2px;">
+                <div class="element" id="elements">
+                    <div class="elements">
+                        <h1 style="color: blue; text-align: center; text-decoration: underline;">HTML ELEMENTS</h1>
+                        <h2>What is element?</h2>
+                        <p>Element is described as the opening tag and closing tag including the content inside the tag, alltogether called as a element.
+                            <br> We have two types of elements.
+                        </p>
+                        <h3>1.Block level element</h3>
+                        <h3>2. Inline element</h3>
+                    </div>
+                    <div class="blocklevel">
+                        <h2>Block level element</h2>
+                        <ul>
+                           <li>It always take a full width of the webpage,</li>
+                           <li> Block level element always starts in a new line,</li>
+                           <li> We can edit the height and width of the block level element.</li>
+                           <li>We can use inline element inside the block level element.</li>
+                        </ul>
+                        <h3>Examples:</h3>
+                        <ul class="lists">
+                            <li>paragraph tag</li>
+                            <li>&lt;h1&gt; to &lt;h6&gt;</li>
+                            <li>semantic tags & Non-semantic tags</li>
+                            <li>Lists</li>
+                            <li>Forms</li>
+                            <li>Table</li>
+                        </ul>
+                    </div>
+                    <div class="blocklevel">
+                        <h2>Inline element</h2>
+                        <ul>
+                            <li>Inline element just take the content width only, not the whole width.</li>
+                            <li>It won't start in a new line.</li>
+                            <li>we can't edit the height and width of the inline element.</li>
+                            <li>we can't add any block level element.</li>
+                        </ul>
+                        <h3>Examples:</h3>
+                        <ol>
+                             <li>&lt;a&gt;</li>
+                             <li>&lt;img&gt;</li>
+                             <li>&lt;b&gt;</li>
+                             <li>&lt;span&gt;</li>
+                             <li>&lt;input&gt;</li>
+                             <li>&lt;label&gt;</li>
+                             <li>&lt;br&gt;,&lt;i&gt;</li>
+                        </ol>
+                    </div>
+                </div><hr style="margin-top: 30px;">
+                <div class="semantic" id="semantic">
+                    <div>
+                        <h2 style="color: blue; text-align: center;text-decoration: underline;">semantic elements</h2>
+                        <li>
+                           semantic elements are just used to give meaning to the content, it won't give any behaviour
+                             to the content, it is mainly used for the wraping of the content as a containers.
+                             which we can use to edit and design in the css, bootstrap.<br>
+                        </li>
+                        <li>
+                             It is used to structure html document readable for the developers.
+                        </li>
+                        <li>
+                            It is also used for the SEO to understand the structure and content in a effective way.
+                        </li>
+                        <h3>semantic tags</h3>
+                        <dl class="dl">
+                            <dt>&lt;header&gt;</dt>
+                            <dd> Defines a header for a page or section.</dd>
+                            <dt>&lt;article&gt;</dt>
+                            <dd> Represents self-contained, independent content (like a blog post).</dd>
+                            <dt>&lt;nav&gt;</dt>
+                            <dd>  Defines a set of navigation links.</dd>
+                            <dt>&lt;main&gt;</dt>
+                            <dd>  Defines the main content of the page (only one &lt;main&gt; per page).</dd>
+                            <dt>&lt;section&gt;</dt>
+                            <dd> Defines a thematic grouping of content.</dd>
+                            <dt>&lt;footer&gt;</dt>
+                            <dd>  Defines a footer for a page or section.</dd>
+                            <dt>&lt;aside&gt;</dt>
+                            <dd>  Defines content that is related but not central to the main content (e.g., sidebar).</dd>
+                            
+                        </dl>
+                    </div>
+                    <div>
+                        <h2>Non-semantic elements</h2>
+                        <li>It won't give any meaning to the content for the browser or the developers.</li>
+                        <li>It is just used for the structuring of the content as a generic containers</li>
+                        <li>We can use this multiple times in a webpage.</li>
+                        <h3>example</h3>
+                         <dl class="dl">
+                            <dt>&lt;div&gt;</dt>
+                            <dd> A generic block-level container.</dd>
+                            <dt>&lt;span&gt;</dt>
+                            <dd> A generic inline container.</dd>
+                         </dl>
+                    </div>
+                </div><hr style="margin-top: 30px;">
+                <div class="anchortag" id="link">
+                    <div class="adefinition">
+                        <h1 style="color: blue;text-align: center; text-decoration: underline;">ANCHOR TAG</h1>
+                         <h2>what is &lt;a&gt;?</h2>
+                         <li>Anchor tag is used for navigation. It used as a link to navigate from one website to another website or within the same page.</li>
+                         <li>It defines as a hyperlink. The important attribute we use in anchor tag is href, it used to give the url of the targeted webpage.</li>
+                         <li>We can give url in two types, one is Absolute url, another one is Relative url.</li>
+                         <li>we are also using target attribute in anchor tag to open our webpage in a separate new tab.</li>
+                         <h3 style="margin-top: 20px; font-weight: bolder; text-decoration: underline; text-align: center;">anchor tag reference</h3>
+                         <img src="htmlimages/anchor-tag.png" alt="anchortagimg" width="800px" height="300px">
+                    </div>
+                    <div class="amethods">
+                       <h2>Methods:</h2> 
+                       <h3 style="text-align: center;">We can give anchor tags in a different methods like</h3>
+                       <li>Text (as a link in anchor tag)</li>
+                       <li>Image (as a link in anchor tag)</li>
+                       <li>button (as a link in anchor tag)</li>
+                    </div>
+                </div><hr style="margin-top: 30px;">
+                <div class="attributes">
+                    <div class="attributesdef">
+                        <h1 style="text-align: center; color: blue; text-decoration: underline;">Attributes</h1>
+                        <h2>what is attributes?</h2>
+                        <li>Attributes are used inside the opening tag of the element to give addtional information to the element.</li>
+                        <li>It must be in the opening tag of the element.</li>
+                        <li>All html elements can have attribute.</li>
+                    </div>
+                    <div class="attributesex">
+                        <h3>some of the important attributes we are using in html are,</h3>
+                        <table style="margin-top: 10px;">
+                           <tr>
+                            <th>href:</th>
+                            <td>we use this inside the anchor tag to provide url for the anchor tag.</td>
+                           </tr>
+                           <tr>
+                            <td colspan="2"><span>&lt;a href="index.html"&gt;IT magic&lt;/a&gt;</span></td>
+                            </tr>
+                            <tr>
+                             <th>src:</th>
+                            <td>we use this inside the image tag to provide source of the image.</td>
+                            </tr>
+                            <tr>
+                            <td colspan="2"><span>&lt;img src="htmlimages/image"/&gt;</span></td>
+                            </tr>
+                            <tr>
+                             <th>alt:</th>
+                            <td>we use this inside the image tag to provide the description of the image if it is failed to load on the webpage.</td>
+                            </tr>
+                            <tr>
+                            <td colspan="2"><span>&lt;img src="htmlimages/image" alt="image"/&gt;</span></td>
+                            </tr> 
+                            <tr>
+                            <th>style:</th>
+                            <td>We use this inside the starting tag to give design the element.</td>
+                             </tr>
+                             <tr>
+                            <td colspan="2"><span>&lt;h1 style="property:value;"&gt; My web page &lt;/h1&gt;</span></td>
+                            </tr>
+                        </table>
+                        <p>We also have a attributes like height, width to edit the sizes.</p>
+                        <p>We have a lot of attributes for form, we will see them all in the form section.</p>
+                       </div>
+                </div>
+            </div>
+        </section> 
+    </body>
+</html>
